@@ -1,0 +1,75 @@
+# ---------- macOS system files ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# ---------- Windows system files ----------
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ---------- Quarto ----------
+/.quarto/
+/_site/
+/_book/
+*_cache/
+*_files/
+*.quarto_ipynb
+**/.quarto_ipynb
+.jupyter_cache/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.env
+build/
+dist/
+eggs/
+.eggs/
+wheels/
+*.egg-info/
+*.egg
+.installed.cfg
+MANIFEST
+.pytest_cache/
+.mypy_cache/
+
+# ---------- Jupyter Lab / Notebook ----------
+.ipynb_checkpoints/
+.virtual_documents/
+.jupyter/
+profile_default/
+ipython_config.py
+
+# ---------- R and RStudio ----------
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+*.Rcheck/
+renv/library/
+
+# ---------- IDEs and editors ----------
+.vscode/
+.idea/
+.spyder-py3/
+*.swp
+*.swo
+*~
+
+**/*.quarto_ipynb
