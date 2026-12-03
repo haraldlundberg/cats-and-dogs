@@ -2,8 +2,9 @@
 title: "A Paper About Cat + Dog Adoptions In Seattle"
 date: today
 author: 
-  name: Alec Chen
-  affiliation: University of Wisconsin-Madison
+  - name: Alec Chen
+    affiliation: University of Wisconsin-Madison
+  - name: Harald Lundberg
 format:
   html:
     toc: true
@@ -81,7 +82,7 @@ These data contain `{python} f"{obs:,}"` observations and `{python} cols` column
 #| tbl-summary: "Random sample of 3 observations from the Seattle pets dataset."
 
 # Review a sample of the data
-df.sample(3)
+display(Markdown(df.sample(3).to_markdown(index=False)))
 ```
 
 A common pattern when working with data in Python, a Quarto document, or a Jupyter notebook is to create a "data dictionary" that describes the variables in the dataset. This dictionary is useful for understanding the data and for documentation purposes. Here the code creates that dictionary and then uses Pandas to render a table that operates as a data dictionary for readers.
