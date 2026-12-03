@@ -1,0 +1,5 @@
+---
+title: "About"
+---
+
+This site is the final project for Psych 750: Programming for Behavioral Data Science
